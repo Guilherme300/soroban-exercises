@@ -37,7 +37,7 @@ const translations: Record<Language, Translations> = {
             time: 'Tempo',
         },
         results: {
-            title: 'Semana Concluída',
+            title: 'Sessão Concluída',
             totalTime: 'Tempo Total',
             correct: 'Acertos',
             incorrect: 'Erros',
