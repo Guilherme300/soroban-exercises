@@ -45,7 +45,7 @@ export const HistoryPage = () => {
                                     <span style={{ opacity: 0.7 }}>Time: </span>
                                     <strong>{entry.totalTimeSeconds.toFixed(0)}s</strong>
                                 </div>
-                                <div style={{ gridColumn: 'span 2' }}>
+                                <div className="col-span-full">
                                     <span style={{ opacity: 0.7 }}>Ops: </span>
                                     {entry.config.operations.map(op => (
                                         <span key={op} style={{

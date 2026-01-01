@@ -52,7 +52,7 @@ export const ConfigurationPage = () => {
                 {/* Difficulty */}
                 <section>
                     <h3>{t('config.difficulty')}</h3>
-                    <div className="grid-2" style={{ gridTemplateColumns: 'repeat(3, 1fr)', marginTop: '1rem' }}>
+                    <div className="grid-3" style={{ marginTop: '1rem' }}>
                         {difficulties.map(d => (
                             <Button
                                 key={d}
@@ -68,7 +68,7 @@ export const ConfigurationPage = () => {
                 {/* Operations */}
                 <section>
                     <h3>{t('config.operations')}</h3>
-                    <div className="grid-2" style={{ gridTemplateColumns: '1fr 1fr', marginTop: '1rem' }}>
+                    <div className="grid-responsive" style={{ marginTop: '1rem' }}>
                         {operations.map(op => {
                             const active = config.operations.includes(op.id);
                             return (
@@ -91,7 +91,7 @@ export const ConfigurationPage = () => {
                 <section>
                     <h3>{t('config.timerMode')}</h3>
                     <div className="flex-col" style={{ marginTop: '1rem' }}>
-                        <div className="grid-2" style={{ gridTemplateColumns: 'repeat(3, 1fr)' }}>
+                        <div className="grid-3">
                             {timerModes.map(m => (
                                 <Button
                                     key={m.id}

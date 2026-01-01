@@ -8,15 +8,20 @@
   --hue-warning: 35;
 
   /* Backgrounds */
-  --bg-app: 220 30% 10%;        /* Deep dark blue */
-  --bg-card: 220 25% 15%;       /* Slightly lighter */
+  --bg-app: 220 30% 10%;
+  /* Deep dark blue */
+  --bg-card: 220 25% 15%;
+  /* Slightly lighter */
   --bg-input: 220 20% 20%;
   --bg-hover: 220 20% 25%;
 
   /* Foregrounds */
-  --fg-primary: 220 10% 98%;    /* Almost white */
-  --fg-secondary: 220 10% 70%;  /* Grayish */
-  --fg-accent: 210 100% 60%;    /* Bright Blue */
+  --fg-primary: 220 10% 98%;
+  /* Almost white */
+  --fg-secondary: 220 10% 70%;
+  /* Grayish */
+  --fg-accent: 210 100% 60%;
+  /* Bright Blue */
 
   /* UI Colors */
   --color-primary: 210 100% 60%;
@@ -133,35 +138,153 @@ body {
 }
 
 /* Typography */
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   line-height: 1.2;
   font-weight: 700;
   color: hsl(var(--fg-primary));
 }
 
-h1 { font-size: 2.5rem; letter-spacing: -0.05em; }
-h2 { font-size: 2rem; letter-spacing: -0.03em; }
-h3 { font-size: 1.5rem; }
+h1 {
+  font-size: 2.5rem;
+  letter-spacing: -0.05em;
+}
+
+h2 {
+  font-size: 2rem;
+  letter-spacing: -0.03em;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
 
 p {
   color: hsl(var(--fg-secondary));
 }
 
-.text-center { text-align: center; }
-.text-display { font-size: 4rem; font-weight: 800; letter-spacing: -0.05em; }
+.text-center {
+  text-align: center;
+}
+
+.text-display {
+  font-size: 4rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
 
 /* Grid/Flex */
-.flex-col { display: flex; flex-direction: column; gap: var(--space-md); }
-.flex-row { display: flex; align-items: center; gap: var(--space-md); }
-.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-md); }
-.justify-between { justify-content: space-between; }
-.items-center { align-items: center; }
-.w-full { width: 100%; }
+.flex-col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.flex-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+/* Responsive Grid that auto-fits */
+.grid-responsive {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: var(--space-md);
+}
+
+.col-span-full {
+  grid-column: 1 / -1;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.w-full {
+  width: 100%;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  :root {
+    --space-lg: 1rem;
+    --space-xl: 1.5rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+  }
+
+  .text-display {
+    font-size: 2.5rem;
+  }
+
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr !important;
+  }
+
+  .container {
+    padding: var(--space-sm);
+  }
+
+  .card {
+    padding: var(--space-md);
+  }
+
+  .btn {
+    padding: 0.6rem 1rem;
+    font-size: 0.95rem;
+  }
+
+  /* Make Start button bigger on mobile too as it's a primary action */
+  .btn-large-mobile {
+    padding: 1rem;
+    font-size: 1.1rem;
+  }
+}
 
 /* Animations */
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .animate-fade-in {
