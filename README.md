@@ -42,6 +42,24 @@ A focused, premium web application for practicing Soroban mental math logic.
 3. **Open Browser**
    Access `http://localhost:5173`.
 
+---
+
+## Desktop & Mobile (Tauri)
+
+This application can also be run as a native Desktop or Android app using [Tauri](https://tauri.app/).
+
+### Commands
+
+| Platform | Development | Build |
+| :--- | :--- | :--- |
+| **Web** | `npm run dev` | `npm run build` |
+| **Desktop** | `npm run tauri:dev` | `npm run tauri:build` |
+| **Android** | `npm run tauri:android:dev` | `npm run tauri:android:build` |
+
+### Setup & Prerequisites
+
+Building for Desktop or Android requires specific system dependencies (Rust, JDK, Android SDK). 
+
 ## Features
 - **Configurable**: Choose operations, difficulty, and timer (Stopwatch/Countdown).
 - **Practice Mode**: Distraction-free interface with instant feedback.
